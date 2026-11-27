@@ -104,7 +104,7 @@ setTimeout(function(){if(!document.querySelector('.aos-init'))document.querySele
     {sel:'.hero-chip-0',items:['CA · 5th Rank','Chartered Accountant','Finance Depth']},
     {sel:'.hero-chip-1',items:['Product Manager','Systems Builder','Fraud Prevention']},
     {sel:'.hero-chip-2',items:['Builds with AI','CXO Dashboards','Founder’s Office']},
-    {sel:'.hero-chip-3',items:['2,150+ Trained','ICSI AI4CS Faculty','Educator & Author','Portrait Artist']}
+    {sel:'.hero-chip-3',items:['2,150+ Trained','ICAI & ICSI Faculty','Educator & Author','Portrait Artist']}
   ];
   slots.forEach(function(s,i){
     var el=document.querySelector(s.sel);
@@ -388,7 +388,7 @@ var KB = [
     answer: 'As a product manager Kiran owns the full chain: problem discovery, market analysis, white paper, BRD and PRD, user stories, wireframes, business logic, MVP scope, testing, UAT, client demos and go-to-market. He builds working prototypes with AI coding agents, walks engineers through the business flow and finance logic behind every screen, and signs off releases after UAT.',
     related: ['products', 'flow', 'team'] },
   { id: 'ai', label: 'AI and what he builds', phrases: ['artificial intelligence', 'generative ai', 'gen ai', 'claude code', 'built with ai', 'ai tools', 'vibe coding'], kw: ['ai', 'claude', 'mcp', 'agent', 'gpt', 'chatgpt', 'gemini', 'llm', 'prompt', 'copilot', 'notebooklm', 'coding'],
-    answer: 'Kiran builds with AI every day: <strong>Claude Code, MCP and AI coding agents</strong> to turn business logic into working tools such as Flowchart Studio, TestKit, the CS Compliance Command Center and product modules for client pitches, plus custom GPTs and Gems for consulting delivery. He also teaches AI: 2,150+ professionals trained and ICSI AI4CS faculty.',
+    answer: 'Kiran builds with AI every day: <strong>Claude Code, MCP and AI coding agents</strong> to turn business logic into working tools such as Flowchart Studio, TestKit, the CS Compliance Command Center and product modules for client pitches, plus custom GPTs and Gems for consulting delivery. He also teaches AI and automation: 2,150+ professionals and students trained across ICAI and ICSI.',
     related: ['flow', 'cs', 'automation'] },
   { id: 'flow', label: 'Flowchart Studio and TestKit', phrases: ['flowchart studio', 'pm tool', 'test kit'], kw: ['flowchart', 'studio', 'testkit', 'swimlane', 'testing'],
     answer: '<strong>Flowchart Studio</strong> turns a rough idea into a validated swimlane flowchart, flags dead ends and ownership gaps, and links each step to the screens, database tables and code behind it. <strong>TestKit</strong> runs repeatable, role-based checks with no AI judgement. Kiran built both with AI coding agents and used them to test the DRS platform.',
@@ -396,11 +396,11 @@ var KB = [
   { id: 'automation', label: 'Automation', phrases: ['power query', 'power automate', 'excel vba', 'automation', 'automations', 'automate', 'automated', 'automating'], kw: ['automat', 'vba', 'macro', 'excel', 'efficien', 'rpa', 'script'],
     answer: 'Kiran automates finance and operations work: the <strong>close and consolidation tool</strong> (Excel, VBA, Power Query) that cut close from ~15 days to under half a day; Excel/VBA reconciliation tools during articleship (~50% efficiency gain); post-ERP validation and reconciliation checks; Power BI dashboards; and AI assistants for consulting delivery.',
     related: ['close', 'ai', 'tools'] },
-  { id: 'cs', label: 'Work for Company Secretaries', phrases: ['company secretary', 'company secretaries', 'command center', 'command centre', 'related party', 'cs work', 'for cs'], kw: ['cs', 'icsi', 'lodr', 'sebi', 'roc', 'rpt', 'masterclass', 'secretarial', 'compliance'],
-    answer: 'For Company Secretaries, Kiran is <strong>ICSI AI4CS faculty</strong> (400+ CS in Indore, 100+ in Thane). He built the <strong>AI for CS Masterclass</strong> (13 modules, live demos, exercises and practice company files) and the <strong>CS Compliance Command Center</strong>, an offline app for ROC and SEBI LODR deadlines, director disqualification risk, penalty exposure and Related Party Transaction approvals (Sec 188, Reg 23), with client data kept on the laptop.',
+  { id: 'cs', label: 'Work for Company Secretaries & CAs', phrases: ['company secretary', 'company secretaries', 'command center', 'command centre', 'related party', 'cs work', 'for cs'], kw: ['cs', 'icsi', 'lodr', 'sebi', 'roc', 'rpt', 'masterclass', 'secretarial', 'compliance'],
+    answer: 'For Company Secretaries and Chartered Accountants, Kiran delivers guest faculty sessions and masterclasses on practical AI tools, automation, and compliance workflows at ICSI and ICAI.',
     related: ['training', 'ai', 'articleship'] },
   { id: 'training', label: 'Training and faculty', phrases: ['study circle', 'smart investment'], kw: ['train', 'teach', 'faculty', 'session', 'workshop', 'judge', 'mentor', 'speaker', 'curriculum', 'singapore', 'icai', 'lecture'],
-    answer: 'Kiran has trained <strong>2,150+ professionals</strong> in AI tools, Excel and Power BI. He is ICSI AI4CS faculty (400+ Company Secretaries in Indore, 100+ in Thane), has served as a Judge at ICSI AI4CS, Mumbai (evaluating participants’ AI-built solutions), taught at an ICAI study circle, and wrote Smart Investment study material for a Singapore-based wealth firm.',
+    answer: 'Kiran has trained <strong>2,150+ professionals and students</strong> across CA and CS fraternities. He has delivered guest lectures and hands-on workshops at <strong>ICAI</strong> and <strong>ICSI</strong>, teaching practical AI tools, Advanced Excel, and automation to streamline finance, accounting, and compliance operations, and wrote Smart Investment study material for a Singapore-based wealth firm.',
     related: ['cs', 'beyond', 'education'] },
   { id: 'idfc', label: 'IDFC FIRST Bank', phrases: ['corporate banking', 'relationship manager', 'credit appraisal', 'working capital'], kw: ['idfc', 'bank', 'credit', 'cam', 'appraisal', 'loan', 'borrower', 'covenant', 'lending', 'pune', 'promot'],
     answer: 'At <strong>IDFC FIRST Bank</strong>, Pune (Mar 2023 to Jan 2025), Kiran worked in Corporate Banking and was promoted from Credit Analyst to Associate Relationship Manager in April 2024. He owned credit analysis and relationships for <strong>20+ corporate clients</strong> in Manufacturing, Renewable Energy and Automobile, built financial models and forecasts, and presented Credit Appraisal Memoranda to credit committees, resulting in sanctioned facilities.',
